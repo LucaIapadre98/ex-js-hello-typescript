@@ -1,0 +1,2 @@
+let messaggio = 'Hello TypeScript!';
+
